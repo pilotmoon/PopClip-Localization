@@ -22,6 +22,9 @@
 /* Placeholder is app name. Example: `PopClip Update Ready` */
 "%@ Update Ready" = "%@ 업데이트 준비 완료";
 
+/* Accessibility label for an Actions list row hidden from the bar; %@ is the action or folder name */
+"%@, hidden from bar" = "%@, 막대에서 가려짐";
+
 /* Accessibility label for a separator row holding the insertion point; %@ is the separator style name, e.g. Section Break */
 "%@, new actions inserted above" = "%@, 새 작업이 위에 삽입됨";
 
@@ -91,7 +94,7 @@
 /* No comment provided by engineer. */
 "Appear automatically" = "자동으로 표시";
 
-/* Title of the appearance settings section: visual appearance such as dark/light mode, color, and size. */
+/* Bar setting: whether the PopClip bar is light or dark, like the macOS Appearance setting */
 "Appearance" = "모양";
 
 /* No comment provided by engineer. */
@@ -114,6 +117,9 @@
 
 /* No comment provided by engineer. */
 "Automatic updates" = "자동 업데이트";
+
+/* Title of the settings section for the PopClip bar (the row of action buttons that pops up over selected text): its theme, size, light or dark appearance, and position. Not the macOS menu bar. */
+"Bar" = "막대";
 
 /* Action settings subtitle. %1$@ is the source extension name. */
 "Based on %1$@" = "%1$@ 기반";
@@ -171,6 +177,9 @@
 
 /* icon picker option: shape is a circle */
 "Circle" = "원";
+
+/* Theme of the PopClip bar: the earlier design */
+"Classic" = "클래식";
 
 /* icon picker: button that clears/empties the picker input */
 "Clear" = "지우기";
@@ -250,9 +259,6 @@
 
 /* No comment provided by engineer. */
 "Email" = "이메일";
-
-/* Menu checkbox: whether this action is shown */
-"Enabled" = "활성화됨";
 
 /* extension info: special permissions the extension has */
 "Entitlements" = "권한";
@@ -341,8 +347,14 @@
 /* No comment provided by engineer. */
 "Get Extensions" = "확장 프로그램 가져오기";
 
+/* Theme of the PopClip bar: Apple's Liquid Glass design. Use the word your language uses in Apple's 'Liquid Glass' (often the English word Glass). */
+"Glass" = "Glass";
+
 /* No comment provided by engineer. */
 "Guide" = "가이드";
+
+/* Menu item: hide every action in this folder from the bar */
+"Hide All" = "모두 가리기";
 
 /* Toggle: hide a stored secret value such as an API key */
 "Hide Secret" = "비밀 가리기";
@@ -364,6 +376,9 @@
 
 /* Show As menu item: display this action as an icon */
 "Icon" = "아이콘";
+
+/* Show As menu item: display this action as its icon followed by its name */
+"Icon and Text" = "아이콘 및 텍스트";
 
 /* No comment provided by engineer. */
 "Icon error" = "아이콘 오류";
@@ -515,6 +530,9 @@
 /* No comment provided by engineer. */
 "New Folder" = "새 폴더";
 
+/* Menu item: put the selected actions and folders into a new folder */
+"New Folder with Selection" = "선택 항목을 포함하는 새로운 폴더";
+
 /* Menu command: create another instance of this extension */
 "New Instance" = "새 인스턴스";
 
@@ -613,7 +631,7 @@
 /* No comment provided by engineer. */
 "Popup Item" = "팝업 항목";
 
-/* Appearance setting: where the PopClip bar appears */
+/* Bar setting: where the PopClip bar appears */
 "Position" = "위치";
 
 /* No comment provided by engineer. */
@@ -701,8 +719,14 @@
 /* No comment provided by engineer. */
 "Show \"%@\" in the actions list" = "작업 목록에 “%@” 표시";
 
-/* Submenu title: how this action is shown — icon or text */
+/* Menu item: show every action in this folder on the bar */
+"Show All" = "모두 표시";
+
+/* Submenu title: how this action is shown — icon, text, or both */
 "Show As" = "다음으로 표시";
+
+/* Menu checkbox: whether this action is shown on the bar (a hidden action stays available in the Command Bar) */
+"Show in Bar" = "막대에 표시";
 
 /* No comment provided by engineer. */
 "Show in menu bar" = "메뉴 막대에 표시";
@@ -731,7 +755,7 @@
 /* Account status; %@ is the date the user signed in */
 "Signed in: %@" = "로그인됨: %@";
 
-/* Appearance setting: size of the PopClip bar */
+/* Bar setting: size of the PopClip bar */
 "Size" = "크기";
 
 /* Extension info source value: installed from a text snippet */
@@ -742,6 +766,9 @@
 
 /* No comment provided by engineer. */
 "Software Update" = "소프트웨어 업데이트";
+
+/* Theme of the PopClip bar: the current design, opaque */
+"Solid" = "솔리드";
 
 /* Button tooltip: sort the extensions list */
 "Sort" = "정렬";
@@ -764,9 +791,6 @@
 /* icon picker option: diagonal 'strike' or 'slash' line drawn over icon */
 "Strike" = "사선";
 
-/* Appearance setting: visual style of the PopClip bar */
-"Style" = "스타일";
-
 /* No comment provided by engineer. */
 "Technical information:" = "기술 정보:";
 
@@ -788,6 +812,9 @@
 
 /* Alert detail text below the file-too-big message; each %@ is a file size such as '10 KB' */
 "The maximum size is about %@ for an SVG file or %@ for a PNG file." = "최대 크기는 SVG 파일의 경우 약 %1$@, PNG 파일의 경우 약 %2$@입니다.";
+
+/* Bar setting: the overall look of the PopClip bar, its shape and proportions */
+"Theme" = "테마";
 
 /* Error shown to the user. 'extension' here means a PopClip add-on/plug-in, not a file-name extension. */
 "This extension is not compatible with this version of PopClip. Please update to the latest version of PopClip." = "이 확장 프로그램은 본 PopClip 버전과 호환되지 않습니다. 최신 PopClip 버전으로 업데이트하세요.";

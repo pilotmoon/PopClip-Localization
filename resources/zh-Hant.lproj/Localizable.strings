@@ -22,6 +22,9 @@
 /* Placeholder is app name. Example: `PopClip Update Ready` */
 "%@ Update Ready" = "%@ 更新已就緒";
 
+/* Accessibility label for an Actions list row hidden from the bar; %@ is the action or folder name */
+"%@, hidden from bar" = "%@，已從動作列隱藏";
+
 /* Accessibility label for a separator row holding the insertion point; %@ is the separator style name, e.g. Section Break */
 "%@, new actions inserted above" = "%@，新動作將插入於上方";
 
@@ -91,7 +94,7 @@
 /* No comment provided by engineer. */
 "Appear automatically" = "自動顯示";
 
-/* Title of the appearance settings section: visual appearance such as dark/light mode, color, and size. */
+/* Bar setting: whether the PopClip bar is light or dark, like the macOS Appearance setting */
 "Appearance" = "外觀";
 
 /* No comment provided by engineer. */
@@ -114,6 +117,9 @@
 
 /* No comment provided by engineer. */
 "Automatic updates" = "自動更新";
+
+/* Title of the settings section for the PopClip bar (the row of action buttons that pops up over selected text): its theme, size, light or dark appearance, and position. Not the macOS menu bar. */
+"Bar" = "動作列";
 
 /* Action settings subtitle. %1$@ is the source extension name. */
 "Based on %1$@" = "以 %1$@ 為基礎";
@@ -171,6 +177,9 @@
 
 /* icon picker option: shape is a circle */
 "Circle" = "圓形";
+
+/* Theme of the PopClip bar: the earlier design */
+"Classic" = "經典";
 
 /* icon picker: button that clears/empties the picker input */
 "Clear" = "清除";
@@ -250,9 +259,6 @@
 
 /* No comment provided by engineer. */
 "Email" = "電子郵件";
-
-/* Menu checkbox: whether this action is shown */
-"Enabled" = "已啟用";
 
 /* extension info: special permissions the extension has */
 "Entitlements" = "權限";
@@ -341,8 +347,14 @@
 /* No comment provided by engineer. */
 "Get Extensions" = "取得擴充功能";
 
+/* Theme of the PopClip bar: Apple's Liquid Glass design. Use the word your language uses in Apple's 'Liquid Glass' (often the English word Glass). */
+"Glass" = "Glass";
+
 /* No comment provided by engineer. */
 "Guide" = "指南";
+
+/* Menu item: hide every action in this folder from the bar */
+"Hide All" = "全部隱藏";
 
 /* Toggle: hide a stored secret value such as an API key */
 "Hide Secret" = "隱藏密鑰";
@@ -364,6 +376,9 @@
 
 /* Show As menu item: display this action as an icon */
 "Icon" = "圖示";
+
+/* Show As menu item: display this action as its icon followed by its name */
+"Icon and Text" = "圖示和文字";
 
 /* No comment provided by engineer. */
 "Icon error" = "圖示錯誤";
@@ -515,6 +530,9 @@
 /* No comment provided by engineer. */
 "New Folder" = "新增檔案夾";
 
+/* Menu item: put the selected actions and folders into a new folder */
+"New Folder with Selection" = "新增包含所選項目的檔案夾";
+
 /* Menu command: create another instance of this extension */
 "New Instance" = "新增實例";
 
@@ -613,7 +631,7 @@
 /* No comment provided by engineer. */
 "Popup Item" = "彈出項目";
 
-/* Appearance setting: where the PopClip bar appears */
+/* Bar setting: where the PopClip bar appears */
 "Position" = "位置";
 
 /* No comment provided by engineer. */
@@ -701,8 +719,14 @@
 /* No comment provided by engineer. */
 "Show \"%@\" in the actions list" = "在動作列表中顯示「%@」";
 
-/* Submenu title: how this action is shown — icon or text */
+/* Menu item: show every action in this folder on the bar */
+"Show All" = "全部顯示";
+
+/* Submenu title: how this action is shown — icon, text, or both */
 "Show As" = "顯示為";
+
+/* Menu checkbox: whether this action is shown on the bar (a hidden action stays available in the Command Bar) */
+"Show in Bar" = "於動作列顯示";
 
 /* No comment provided by engineer. */
 "Show in menu bar" = "於選單列顯示圖示";
@@ -731,7 +755,7 @@
 /* Account status; %@ is the date the user signed in */
 "Signed in: %@" = "已登入：%@";
 
-/* Appearance setting: size of the PopClip bar */
+/* Bar setting: size of the PopClip bar */
 "Size" = "大小";
 
 /* Extension info source value: installed from a text snippet */
@@ -742,6 +766,9 @@
 
 /* No comment provided by engineer. */
 "Software Update" = "軟體更新";
+
+/* Theme of the PopClip bar: the current design, opaque */
+"Solid" = "實色";
 
 /* Button tooltip: sort the extensions list */
 "Sort" = "排序";
@@ -764,9 +791,6 @@
 /* icon picker option: diagonal 'strike' or 'slash' line drawn over icon */
 "Strike" = "斜線";
 
-/* Appearance setting: visual style of the PopClip bar */
-"Style" = "樣式";
-
 /* No comment provided by engineer. */
 "Technical information:" = "技術資訊：";
 
@@ -788,6 +812,9 @@
 
 /* Alert detail text below the file-too-big message; each %@ is a file size such as '10 KB' */
 "The maximum size is about %@ for an SVG file or %@ for a PNG file." = "SVG 檔案的大小上限約為 %1$@，PNG 檔案約為 %2$@。";
+
+/* Bar setting: the overall look of the PopClip bar, its shape and proportions */
+"Theme" = "主題";
 
 /* Error shown to the user. 'extension' here means a PopClip add-on/plug-in, not a file-name extension. */
 "This extension is not compatible with this version of PopClip. Please update to the latest version of PopClip." = "擴充功能與此版本的 PopClip 不相容。請更新至 PopClip 最新版本。";

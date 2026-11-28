@@ -22,6 +22,9 @@
 /* Placeholder is app name. Example: `PopClip Update Ready` */
 "%@ Update Ready" = "Aggiornamento pronto per %@";
 
+/* Accessibility label for an Actions list row hidden from the bar; %@ is the action or folder name */
+"%@, hidden from bar" = "%@, nascosto dalla barra";
+
 /* Accessibility label for a separator row holding the insertion point; %@ is the separator style name, e.g. Section Break */
 "%@, new actions inserted above" = "%@, le nuove azioni vengono inserite sopra";
 
@@ -91,7 +94,7 @@
 /* No comment provided by engineer. */
 "Appear automatically" = "Mostra automaticamente";
 
-/* Title of the appearance settings section: visual appearance such as dark/light mode, color, and size. */
+/* Bar setting: whether the PopClip bar is light or dark, like the macOS Appearance setting */
 "Appearance" = "Aspetto";
 
 /* No comment provided by engineer. */
@@ -114,6 +117,9 @@
 
 /* No comment provided by engineer. */
 "Automatic updates" = "Aggiornamenti automatici";
+
+/* Title of the settings section for the PopClip bar (the row of action buttons that pops up over selected text): its theme, size, light or dark appearance, and position. Not the macOS menu bar. */
+"Bar" = "Barra";
 
 /* Action settings subtitle. %1$@ is the source extension name. */
 "Based on %1$@" = "Basato su %1$@";
@@ -171,6 +177,9 @@
 
 /* icon picker option: shape is a circle */
 "Circle" = "Cerchio";
+
+/* Theme of the PopClip bar: the earlier design */
+"Classic" = "Classico";
 
 /* icon picker: button that clears/empties the picker input */
 "Clear" = "Cancella";
@@ -250,9 +259,6 @@
 
 /* No comment provided by engineer. */
 "Email" = "E-mail";
-
-/* Menu checkbox: whether this action is shown */
-"Enabled" = "Abilitata";
 
 /* extension info: special permissions the extension has */
 "Entitlements" = "Diritti";
@@ -341,8 +347,14 @@
 /* No comment provided by engineer. */
 "Get Extensions" = "Ottieni estensioni";
 
+/* Theme of the PopClip bar: Apple's Liquid Glass design. Use the word your language uses in Apple's 'Liquid Glass' (often the English word Glass). */
+"Glass" = "Glass";
+
 /* No comment provided by engineer. */
 "Guide" = "Guida";
+
+/* Menu item: hide every action in this folder from the bar */
+"Hide All" = "Nascondi tutto";
 
 /* Toggle: hide a stored secret value such as an API key */
 "Hide Secret" = "Nascondi segreto";
@@ -364,6 +376,9 @@
 
 /* Show As menu item: display this action as an icon */
 "Icon" = "Icona";
+
+/* Show As menu item: display this action as its icon followed by its name */
+"Icon and Text" = "Icona e testo";
 
 /* No comment provided by engineer. */
 "Icon error" = "Errore icona";
@@ -515,6 +530,9 @@
 /* No comment provided by engineer. */
 "New Folder" = "Nuova cartella";
 
+/* Menu item: put the selected actions and folders into a new folder */
+"New Folder with Selection" = "Nuova cartella con selezione";
+
 /* Menu command: create another instance of this extension */
 "New Instance" = "Nuova istanza";
 
@@ -613,7 +631,7 @@
 /* No comment provided by engineer. */
 "Popup Item" = "Elemento popup";
 
-/* Appearance setting: where the PopClip bar appears */
+/* Bar setting: where the PopClip bar appears */
 "Position" = "Posizione";
 
 /* No comment provided by engineer. */
@@ -701,8 +719,14 @@
 /* No comment provided by engineer. */
 "Show \"%@\" in the actions list" = "Mostra «%@» nell’elenco azioni";
 
-/* Submenu title: how this action is shown — icon or text */
+/* Menu item: show every action in this folder on the bar */
+"Show All" = "Mostra tutto";
+
+/* Submenu title: how this action is shown — icon, text, or both */
 "Show As" = "Mostra come";
+
+/* Menu checkbox: whether this action is shown on the bar (a hidden action stays available in the Command Bar) */
+"Show in Bar" = "Mostra nella barra";
 
 /* No comment provided by engineer. */
 "Show in menu bar" = "Mostra nella barra dei menu";
@@ -731,7 +755,7 @@
 /* Account status; %@ is the date the user signed in */
 "Signed in: %@" = "Accesso effettuato: %@";
 
-/* Appearance setting: size of the PopClip bar */
+/* Bar setting: size of the PopClip bar */
 "Size" = "Dimensione";
 
 /* Extension info source value: installed from a text snippet */
@@ -742,6 +766,9 @@
 
 /* No comment provided by engineer. */
 "Software Update" = "Aggiornamento software";
+
+/* Theme of the PopClip bar: the current design, opaque */
+"Solid" = "Solido";
 
 /* Button tooltip: sort the extensions list */
 "Sort" = "Ordina";
@@ -764,9 +791,6 @@
 /* icon picker option: diagonal 'strike' or 'slash' line drawn over icon */
 "Strike" = "Barra";
 
-/* Appearance setting: visual style of the PopClip bar */
-"Style" = "Stile";
-
 /* No comment provided by engineer. */
 "Technical information:" = "Informazioni tecniche:";
 
@@ -788,6 +812,9 @@
 
 /* Alert detail text below the file-too-big message; each %@ is a file size such as '10 KB' */
 "The maximum size is about %@ for an SVG file or %@ for a PNG file." = "La dimensione massima è di circa %1$@ per un file SVG o %2$@ per un file PNG.";
+
+/* Bar setting: the overall look of the PopClip bar, its shape and proportions */
+"Theme" = "Tema";
 
 /* Error shown to the user. 'extension' here means a PopClip add-on/plug-in, not a file-name extension. */
 "This extension is not compatible with this version of PopClip. Please update to the latest version of PopClip." = "L’estensione non è compatibile con questa versione di PopClip. Aggiorna all’ultima versione di PopClip.";
