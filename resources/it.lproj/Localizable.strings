@@ -236,7 +236,7 @@
 /* Extension info origin value (describes an extension): signed by the developer */
 "Developer-signed" = "Firmata dallo sviluppatore";
 
-/* macOS 27+ name of the Accessibility permission. Use Apple's localized term for the Privacy & Security pane exactly. */
+/* macOS 27.0 to 27.2 name of the Accessibility permission. Use Apple's localized term for the Privacy & Security pane exactly. */
 "Device Control and Data Access is required" = "È richiesto il permesso Controllo del dispositivo e accesso ai dati";
 
 /* URL rule description */
@@ -619,7 +619,7 @@
 /* No comment provided by engineer. */
 "PopClip needs Accessibility access to read the text you select in other apps and to perform actions for you." = "PopClip necessita dei permessi di accessibilità per leggere il testo che selezioni in altre app e per eseguire azioni al tuo posto.";
 
-/* macOS 27+. Use Apple's localized term for the Device Control and Data Access permission exactly. */
+/* macOS 27.0 to 27.2. Use Apple's localized term for the Device Control and Data Access permission exactly. */
 "PopClip needs Device Control and Data Access to read the text you select in other apps and to perform actions for you." = "PopClip necessita del permesso Controllo del dispositivo e accesso ai dati per leggere il testo che selezioni in altre app e per eseguire azioni al tuo posto.";
 
 /* title of an alert shown when an extension action fails because Reminders permission is denied */
@@ -627,6 +627,9 @@
 
 /* title of an alert shown when an extension action fails because macOS automation permission is denied */
 "PopClip needs permission to control another app" = "PopClip richiede l’autorizzazione per controllare un’altra app";
+
+/* macOS 27.3+. Use Apple's localized term for the System & App Protection Override permission exactly. */
+"PopClip needs System & App Protection Override to read the text you select in other apps and to perform actions for you." = "PopClip necessita del permesso “Ignora protezioni di sistema e app” per leggere il testo che selezioni in altre app e per eseguire azioni al tuo posto.";
 
 /* No comment provided by engineer. */
 "Popup Item" = "Elemento popup";
@@ -664,8 +667,11 @@
 /* No comment provided by engineer. */
 "Request Accessibility Access" = "Richiedi permessi di accessibilità";
 
-/* macOS 27+ button that requests the permission. Use Apple's localized term for the Device Control and Data Access permission exactly. */
+/* macOS 27.0 to 27.2 button that requests the permission. Use Apple's localized term for the Device Control and Data Access permission exactly. */
 "Request Device Control and Data Access" = "Richiedi Controllo del dispositivo e accesso ai dati";
+
+/* macOS 27.3+ button that requests the permission. Use Apple's localized term for the System & App Protection Override permission exactly. */
+"Request System & App Protection Override" = "Richiedi “Ignora protezioni di sistema e app”";
 
 /* No comment provided by engineer. */
 "Reset to Default Icon" = "Ripristina icona predefinita";
@@ -790,6 +796,9 @@
 
 /* icon picker option: diagonal 'strike' or 'slash' line drawn over icon */
 "Strike" = "Barra";
+
+/* macOS 27.3+ name of the Accessibility permission. Use Apple's localized term for the Privacy & Security pane exactly. */
+"System & App Protection Override is required" = "È richiesto il permesso “Ignora protezioni di sistema e app”";
 
 /* No comment provided by engineer. */
 "Technical information:" = "Informazioni tecniche:";

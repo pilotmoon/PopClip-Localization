@@ -236,7 +236,7 @@
 /* Extension info origin value (describes an extension): signed by the developer */
 "Developer-signed" = "開発元署名済み";
 
-/* macOS 27+ name of the Accessibility permission. Use Apple's localized term for the Privacy & Security pane exactly. */
+/* macOS 27.0 to 27.2 name of the Accessibility permission. Use Apple's localized term for the Privacy & Security pane exactly. */
 "Device Control and Data Access is required" = "デバイスの制御とデータへのアクセスが必要です";
 
 /* URL rule description */
@@ -619,7 +619,7 @@
 /* No comment provided by engineer. */
 "PopClip needs Accessibility access to read the text you select in other apps and to perform actions for you." = "PopClipは、他のアプリで選択したテキストを読んだり、あなたのためにアクションを実行するために、アクセシビリティアクセスを必要とします。";
 
-/* macOS 27+. Use Apple's localized term for the Device Control and Data Access permission exactly. */
+/* macOS 27.0 to 27.2. Use Apple's localized term for the Device Control and Data Access permission exactly. */
 "PopClip needs Device Control and Data Access to read the text you select in other apps and to perform actions for you." = "PopClipは、他のアプリで選択したテキストを読んだり、あなたのためにアクションを実行したりするために、「デバイスの制御とデータへのアクセス」を必要とします。";
 
 /* title of an alert shown when an extension action fails because Reminders permission is denied */
@@ -627,6 +627,9 @@
 
 /* title of an alert shown when an extension action fails because macOS automation permission is denied */
 "PopClip needs permission to control another app" = "PopClipに他のアプリを制御する許可が必要です";
+
+/* macOS 27.3+. Use Apple's localized term for the System & App Protection Override permission exactly. */
+"PopClip needs System & App Protection Override to read the text you select in other apps and to perform actions for you." = "PopClipは、他のアプリで選択したテキストを読んだり、あなたのためにアクションを実行したりするために、「システムとアプリの保護の上書き」を必要とします。";
 
 /* No comment provided by engineer. */
 "Popup Item" = "ポップアップ項目";
@@ -664,8 +667,11 @@
 /* No comment provided by engineer. */
 "Request Accessibility Access" = "アクセシビリティアクセスをリクエストする";
 
-/* macOS 27+ button that requests the permission. Use Apple's localized term for the Device Control and Data Access permission exactly. */
+/* macOS 27.0 to 27.2 button that requests the permission. Use Apple's localized term for the Device Control and Data Access permission exactly. */
 "Request Device Control and Data Access" = "デバイスの制御とデータへのアクセスをリクエスト";
+
+/* macOS 27.3+ button that requests the permission. Use Apple's localized term for the System & App Protection Override permission exactly. */
+"Request System & App Protection Override" = "「システムとアプリの保護の上書き」をリクエスト";
 
 /* No comment provided by engineer. */
 "Reset to Default Icon" = "デフォルトアイコンに戻す";
@@ -790,6 +796,9 @@
 
 /* icon picker option: diagonal 'strike' or 'slash' line drawn over icon */
 "Strike" = "斜線";
+
+/* macOS 27.3+ name of the Accessibility permission. Use Apple's localized term for the Privacy & Security pane exactly. */
+"System & App Protection Override is required" = "「システムとアプリの保護の上書き」が必要です";
 
 /* No comment provided by engineer. */
 "Technical information:" = "技術情報:";

@@ -236,7 +236,7 @@
 /* Extension info origin value (describes an extension): signed by the developer */
 "Developer-signed" = "Підписано розробником";
 
-/* macOS 27+ name of the Accessibility permission. Use Apple's localized term for the Privacy & Security pane exactly. */
+/* macOS 27.0 to 27.2 name of the Accessibility permission. Use Apple's localized term for the Privacy & Security pane exactly. */
 "Device Control and Data Access is required" = "Потрібен дозвіл «Керування пристроями й доступ до даних»";
 
 /* URL rule description */
@@ -619,7 +619,7 @@
 /* No comment provided by engineer. */
 "PopClip needs Accessibility access to read the text you select in other apps and to perform actions for you." = "PopClip потребує доступу до спеціальних можливостей, щоб зчитувати виділений текст в інших застосунках та виконувати дії для вас.";
 
-/* macOS 27+. Use Apple's localized term for the Device Control and Data Access permission exactly. */
+/* macOS 27.0 to 27.2. Use Apple's localized term for the Device Control and Data Access permission exactly. */
 "PopClip needs Device Control and Data Access to read the text you select in other apps and to perform actions for you." = "PopClip потребує дозволу «Керування пристроями й доступ до даних», щоб зчитувати виділений текст в інших застосунках та виконувати дії для вас.";
 
 /* title of an alert shown when an extension action fails because Reminders permission is denied */
@@ -627,6 +627,9 @@
 
 /* title of an alert shown when an extension action fails because macOS automation permission is denied */
 "PopClip needs permission to control another app" = "PopClip потребує дозволу на керування іншою програмою";
+
+/* macOS 27.3+. Use Apple's localized term for the System & App Protection Override permission exactly. */
+"PopClip needs System & App Protection Override to read the text you select in other apps and to perform actions for you." = "PopClip потребує дозволу «Обхід захисту системи та програм», щоб зчитувати виділений текст в інших застосунках та виконувати дії для вас.";
 
 /* No comment provided by engineer. */
 "Popup Item" = "Елемент спливного меню";
@@ -664,8 +667,11 @@
 /* No comment provided by engineer. */
 "Request Accessibility Access" = "Запитати доступ до спеціальних можливостей";
 
-/* macOS 27+ button that requests the permission. Use Apple's localized term for the Device Control and Data Access permission exactly. */
+/* macOS 27.0 to 27.2 button that requests the permission. Use Apple's localized term for the Device Control and Data Access permission exactly. */
 "Request Device Control and Data Access" = "Запитати дозвіл «Керування пристроями й доступ до даних»";
+
+/* macOS 27.3+ button that requests the permission. Use Apple's localized term for the System & App Protection Override permission exactly. */
+"Request System & App Protection Override" = "Запитати дозвіл «Обхід захисту системи та програм»";
 
 /* No comment provided by engineer. */
 "Reset to Default Icon" = "Скинути до типової іконки";
@@ -790,6 +796,9 @@
 
 /* icon picker option: diagonal 'strike' or 'slash' line drawn over icon */
 "Strike" = "Перекреслення";
+
+/* macOS 27.3+ name of the Accessibility permission. Use Apple's localized term for the Privacy & Security pane exactly. */
+"System & App Protection Override is required" = "Потрібен дозвіл «Обхід захисту системи та програм»";
 
 /* No comment provided by engineer. */
 "Technical information:" = "Технічна інформація:";
