@@ -410,6 +410,9 @@
 /* extension info: the extension's bundle identifier */
 "Identifier" = "标识符";
 
+/* macOS 27.3+. How to grant the permission. Use Apple's localized names for System Settings and for the two buttons in its System & App Protection Override pane exactly. */
+"In System Settings, click + and add PopClip. Then click “Override System Protections”, not “Choose Apps”." = "在“系统设置”中，点按 + 并添加 PopClip。然后点按“覆盖系统保护”，而不是“选取App”。";
+
 /* No comment provided by engineer. */
 "Include beta versions" = "允许测试版更新";
 
@@ -575,6 +578,9 @@
 /* alert button that opens the macOS Reminders privacy settings pane */
 "Open Reminders Settings" = "打开“提醒事项”设置";
 
+/* macOS 27.3+ button that opens the System & App Protection Override pane. Use Apple's localized name for System Settings. */
+"Open System Settings" = "打开“系统设置”";
+
 /* Accessibility help for a popup button that opens a submenu. */
 "Opens submenu" = "打开子菜单";
 
@@ -628,8 +634,8 @@
 /* title of an alert shown when an extension action fails because macOS automation permission is denied */
 "PopClip needs permission to control another app" = "PopClip 需要权限才能控制其他 App";
 
-/* macOS 27.3+. Use Apple's localized term for the System & App Protection Override permission exactly. */
-"PopClip needs System & App Protection Override to read the text you select in other apps and to perform actions for you." = "PopClip 需要“系统与App保护覆盖”权限，以读取您在其他 App 中选择的文本并为您执行操作。";
+/* macOS 27.3+. Shown under the title “System & App Protection Override is required”. */
+"PopClip needs this permission to read the text you select in other apps and to perform actions for you." = "PopClip 需要此权限，以读取您在其他 App 中选择的文本并为您执行操作。";
 
 /* No comment provided by engineer. */
 "Popup Item" = "弹出项";
@@ -669,9 +675,6 @@
 
 /* macOS 27.0 to 27.2 button that requests the permission. Use Apple's localized term for the Device Control and Data Access permission exactly. */
 "Request Device Control and Data Access" = "请求“设备控制和数据访问”权限";
-
-/* macOS 27.3+ button that requests the permission. Use Apple's localized term for the System & App Protection Override permission exactly. */
-"Request System & App Protection Override" = "请求“系统与App保护覆盖”权限";
 
 /* No comment provided by engineer. */
 "Reset to Default Icon" = "重置为默认图标";

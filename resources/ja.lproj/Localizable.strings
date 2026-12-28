@@ -410,6 +410,9 @@
 /* extension info: the extension's bundle identifier */
 "Identifier" = "識別子";
 
+/* macOS 27.3+. How to grant the permission. Use Apple's localized names for System Settings and for the two buttons in its System & App Protection Override pane exactly. */
+"In System Settings, click + and add PopClip. Then click “Override System Protections”, not “Choose Apps”." = "システム設定で「+」をクリックしてPopClipを追加します。次に、「アプリを選択」ではなく「システム保護を上書き」をクリックします。";
+
 /* No comment provided by engineer. */
 "Include beta versions" = "ベータ版を含む";
 
@@ -575,6 +578,9 @@
 /* alert button that opens the macOS Reminders privacy settings pane */
 "Open Reminders Settings" = "リマインダー設定を開く";
 
+/* macOS 27.3+ button that opens the System & App Protection Override pane. Use Apple's localized name for System Settings. */
+"Open System Settings" = "システム設定を開く";
+
 /* Accessibility help for a popup button that opens a submenu. */
 "Opens submenu" = "サブメニューを開きます";
 
@@ -628,8 +634,8 @@
 /* title of an alert shown when an extension action fails because macOS automation permission is denied */
 "PopClip needs permission to control another app" = "PopClipに他のアプリを制御する許可が必要です";
 
-/* macOS 27.3+. Use Apple's localized term for the System & App Protection Override permission exactly. */
-"PopClip needs System & App Protection Override to read the text you select in other apps and to perform actions for you." = "PopClipは、他のアプリで選択したテキストを読んだり、あなたのためにアクションを実行したりするために、「システムとアプリの保護の上書き」を必要とします。";
+/* macOS 27.3+. Shown under the title “System & App Protection Override is required”. */
+"PopClip needs this permission to read the text you select in other apps and to perform actions for you." = "PopClipは、他のアプリで選択したテキストを読んだり、あなたのためにアクションを実行したりするために、この権限を必要とします。";
 
 /* No comment provided by engineer. */
 "Popup Item" = "ポップアップ項目";
@@ -669,9 +675,6 @@
 
 /* macOS 27.0 to 27.2 button that requests the permission. Use Apple's localized term for the Device Control and Data Access permission exactly. */
 "Request Device Control and Data Access" = "デバイスの制御とデータへのアクセスをリクエスト";
-
-/* macOS 27.3+ button that requests the permission. Use Apple's localized term for the System & App Protection Override permission exactly. */
-"Request System & App Protection Override" = "「システムとアプリの保護の上書き」をリクエスト";
 
 /* No comment provided by engineer. */
 "Reset to Default Icon" = "デフォルトアイコンに戻す";

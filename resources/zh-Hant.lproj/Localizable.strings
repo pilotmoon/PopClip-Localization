@@ -410,6 +410,9 @@
 /* extension info: the extension's bundle identifier */
 "Identifier" = "識別碼";
 
+/* macOS 27.3+. How to grant the permission. Use Apple's localized names for System Settings and for the two buttons in its System & App Protection Override pane exactly. */
+"In System Settings, click + and add PopClip. Then click “Override System Protections”, not “Choose Apps”." = "在「系統設定」中，按一下 + 並加入 PopClip。然後按一下「覆蓋系統防護」，而不是「選擇App」。";
+
 /* No comment provided by engineer. */
 "Include beta versions" = "包含 Beta 版本";
 
@@ -575,6 +578,9 @@
 /* alert button that opens the macOS Reminders privacy settings pane */
 "Open Reminders Settings" = "打開「提醒事項」設定";
 
+/* macOS 27.3+ button that opens the System & App Protection Override pane. Use Apple's localized name for System Settings. */
+"Open System Settings" = "打開「系統設定」";
+
 /* Accessibility help for a popup button that opens a submenu. */
 "Opens submenu" = "開啟子選單";
 
@@ -628,8 +634,8 @@
 /* title of an alert shown when an extension action fails because macOS automation permission is denied */
 "PopClip needs permission to control another app" = "PopClip 需要權限才能控制其他 App";
 
-/* macOS 27.3+. Use Apple's localized term for the System & App Protection Override permission exactly. */
-"PopClip needs System & App Protection Override to read the text you select in other apps and to perform actions for you." = "PopClip 需要「覆蓋系統與App防護」權限，以便讀取您在其他 App 中選取的文字並為您執行動作。";
+/* macOS 27.3+. Shown under the title “System & App Protection Override is required”. */
+"PopClip needs this permission to read the text you select in other apps and to perform actions for you." = "PopClip 需要此權限，以便讀取您在其他 App 中選取的文字並為您執行動作。";
 
 /* No comment provided by engineer. */
 "Popup Item" = "彈出項目";
@@ -669,9 +675,6 @@
 
 /* macOS 27.0 to 27.2 button that requests the permission. Use Apple's localized term for the Device Control and Data Access permission exactly. */
 "Request Device Control and Data Access" = "要求「裝置控制和資料取用」權限";
-
-/* macOS 27.3+ button that requests the permission. Use Apple's localized term for the System & App Protection Override permission exactly. */
-"Request System & App Protection Override" = "要求「覆蓋系統與App防護」權限";
 
 /* No comment provided by engineer. */
 "Reset to Default Icon" = "重設為預設圖示";

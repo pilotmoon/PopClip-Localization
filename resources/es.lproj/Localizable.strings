@@ -410,6 +410,9 @@
 /* extension info: the extension's bundle identifier */
 "Identifier" = "Identificador";
 
+/* macOS 27.3+. How to grant the permission. Use Apple's localized names for System Settings and for the two buttons in its System & App Protection Override pane exactly. */
+"In System Settings, click + and add PopClip. Then click “Override System Protections”, not “Choose Apps”." = "En Ajustes del Sistema, haz clic en + y añade PopClip. Después, haz clic en “Anular protecciones del sistema”, no en “Seleccionar apps”.";
+
 /* No comment provided by engineer. */
 "Include beta versions" = "Incluir versiones beta";
 
@@ -575,6 +578,9 @@
 /* alert button that opens the macOS Reminders privacy settings pane */
 "Open Reminders Settings" = "Abrir ajustes de Recordatorios";
 
+/* macOS 27.3+ button that opens the System & App Protection Override pane. Use Apple's localized name for System Settings. */
+"Open System Settings" = "Abrir Ajustes del Sistema";
+
 /* Accessibility help for a popup button that opens a submenu. */
 "Opens submenu" = "Abre un submenú";
 
@@ -628,8 +634,8 @@
 /* title of an alert shown when an extension action fails because macOS automation permission is denied */
 "PopClip needs permission to control another app" = "PopClip necesita permiso para controlar otra app";
 
-/* macOS 27.3+. Use Apple's localized term for the System & App Protection Override permission exactly. */
-"PopClip needs System & App Protection Override to read the text you select in other apps and to perform actions for you." = "PopClip necesita el permiso de Anulación de las protecciones del sistema y las apps para leer el texto que selecciones en otras aplicaciones y realizar acciones por ti.";
+/* macOS 27.3+. Shown under the title “System & App Protection Override is required”. */
+"PopClip needs this permission to read the text you select in other apps and to perform actions for you." = "PopClip necesita este permiso para leer el texto que selecciones en otras aplicaciones y realizar acciones por ti.";
 
 /* No comment provided by engineer. */
 "Popup Item" = "Elemento emergente";
@@ -669,9 +675,6 @@
 
 /* macOS 27.0 to 27.2 button that requests the permission. Use Apple's localized term for the Device Control and Data Access permission exactly. */
 "Request Device Control and Data Access" = "Solicitar permiso de Control de dispositivos y acceso a datos";
-
-/* macOS 27.3+ button that requests the permission. Use Apple's localized term for the System & App Protection Override permission exactly. */
-"Request System & App Protection Override" = "Solicitar Anulación de las protecciones del sistema y las apps";
 
 /* No comment provided by engineer. */
 "Reset to Default Icon" = "Restablecer icono predeterminado";

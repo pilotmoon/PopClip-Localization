@@ -410,6 +410,9 @@
 /* extension info: the extension's bundle identifier */
 "Identifier" = "Identifikátor";
 
+/* macOS 27.3+. How to grant the permission. Use Apple's localized names for System Settings and for the two buttons in its System & App Protection Override pane exactly. */
+"In System Settings, click + and add PopClip. Then click “Override System Protections”, not “Choose Apps”." = "V Systémových nastaveniach kliknite na + a pridajte PopClip. Potom kliknite na „Obchádzať systémové ochrany“, nie na „Vyberte apky“.";
+
 /* No comment provided by engineer. */
 "Include beta versions" = "Vrátane beta verzií";
 
@@ -575,6 +578,9 @@
 /* alert button that opens the macOS Reminders privacy settings pane */
 "Open Reminders Settings" = "Otvoriť nastavenia Pripomienok";
 
+/* macOS 27.3+ button that opens the System & App Protection Override pane. Use Apple's localized name for System Settings. */
+"Open System Settings" = "Otvoriť Systémové nastavenia";
+
 /* Accessibility help for a popup button that opens a submenu. */
 "Opens submenu" = "Otvorí podmenu";
 
@@ -628,8 +634,8 @@
 /* title of an alert shown when an extension action fails because macOS automation permission is denied */
 "PopClip needs permission to control another app" = "PopClip potrebuje povolenie na ovládanie inej aplikácie";
 
-/* macOS 27.3+. Use Apple's localized term for the System & App Protection Override permission exactly. */
-"PopClip needs System & App Protection Override to read the text you select in other apps and to perform actions for you." = "PopClip potrebuje povolenie „Obchádzanie ochrany systému a apiek“, aby mohol čítať text, ktorý vyberiete v iných aplikáciách, a vykonávať akcie za vás.";
+/* macOS 27.3+. Shown under the title “System & App Protection Override is required”. */
+"PopClip needs this permission to read the text you select in other apps and to perform actions for you." = "PopClip potrebuje toto povolenie, aby mohol čítať text, ktorý vyberiete v iných aplikáciách, a vykonávať akcie za vás.";
 
 /* No comment provided by engineer. */
 "Popup Item" = "Položka vyskakovacieho okna";
@@ -669,9 +675,6 @@
 
 /* macOS 27.0 to 27.2 button that requests the permission. Use Apple's localized term for the Device Control and Data Access permission exactly. */
 "Request Device Control and Data Access" = "Vyžiadať Ovládanie zariadenia a prístup k dátam";
-
-/* macOS 27.3+ button that requests the permission. Use Apple's localized term for the System & App Protection Override permission exactly. */
-"Request System & App Protection Override" = "Vyžiadať „Obchádzanie ochrany systému a apiek“";
 
 /* No comment provided by engineer. */
 "Reset to Default Icon" = "Obnoviť predvolenú ikonu";

@@ -410,6 +410,9 @@
 /* extension info: the extension's bundle identifier */
 "Identifier" = "Mã định danh";
 
+/* macOS 27.3+. How to grant the permission. Use Apple's localized names for System Settings and for the two buttons in its System & App Protection Override pane exactly. */
+"In System Settings, click + and add PopClip. Then click “Override System Protections”, not “Choose Apps”." = "Trong Cài đặt hệ thống, bấm vào + và thêm PopClip. Sau đó bấm vào “Ghi đè biện pháp bảo vệ hệ thống”, không phải “Chọn ứng dụng”.";
+
 /* No comment provided by engineer. */
 "Include beta versions" = "Bao gồm các phiên bản thử nghiệm";
 
@@ -575,6 +578,9 @@
 /* alert button that opens the macOS Reminders privacy settings pane */
 "Open Reminders Settings" = "Mở cài đặt Lời nhắc";
 
+/* macOS 27.3+ button that opens the System & App Protection Override pane. Use Apple's localized name for System Settings. */
+"Open System Settings" = "Mở Cài đặt hệ thống";
+
 /* Accessibility help for a popup button that opens a submenu. */
 "Opens submenu" = "Mở menu con";
 
@@ -628,8 +634,8 @@
 /* title of an alert shown when an extension action fails because macOS automation permission is denied */
 "PopClip needs permission to control another app" = "PopClip cần quyền để điều khiển ứng dụng khác";
 
-/* macOS 27.3+. Use Apple's localized term for the System & App Protection Override permission exactly. */
-"PopClip needs System & App Protection Override to read the text you select in other apps and to perform actions for you." = "PopClip cần quyền “Ghi đè biện pháp bảo vệ hệ thống & ứng dụng” để đọc văn bản bạn chọn trong các ứng dụng khác và thực hiện các hành động cho bạn.";
+/* macOS 27.3+. Shown under the title “System & App Protection Override is required”. */
+"PopClip needs this permission to read the text you select in other apps and to perform actions for you." = "PopClip cần quyền này để đọc văn bản bạn chọn trong các ứng dụng khác và thực hiện các hành động cho bạn.";
 
 /* No comment provided by engineer. */
 "Popup Item" = "Mục bật lên";
@@ -669,9 +675,6 @@
 
 /* macOS 27.0 to 27.2 button that requests the permission. Use Apple's localized term for the Device Control and Data Access permission exactly. */
 "Request Device Control and Data Access" = "Yêu cầu quyền Điều khiển thiết bị và truy cập dữ liệu";
-
-/* macOS 27.3+ button that requests the permission. Use Apple's localized term for the System & App Protection Override permission exactly. */
-"Request System & App Protection Override" = "Yêu cầu quyền “Ghi đè biện pháp bảo vệ hệ thống & ứng dụng”";
 
 /* No comment provided by engineer. */
 "Reset to Default Icon" = "Đặt lại về biểu tượng mặc định";
