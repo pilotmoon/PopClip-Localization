@@ -551,6 +551,9 @@
 /* No comment provided by engineer. */
 "No icons found." = "Nenhum ícone encontrado.";
 
+/* macOS 27.3+. Message in the status menu when the user has allowed PopClip to control only certain apps, and the given app is not one of them. %@ is the app name. */
+"No permission to control %@" = "Sem permissão para controlar %@";
+
 /* No comment provided by engineer. */
 "None" = "Nenhum";
 
@@ -636,6 +639,9 @@
 
 /* macOS 27.3+. Shown under the title “System & App Protection Override is required”. */
 "PopClip needs this permission to read the text you select in other apps and to perform actions for you." = "O PopClip precisa desta permissão para ler o texto selecionado em outros apps e executar ações para você.";
+
+/* macOS 27.3+. Title of a note shown when the user has allowed PopClip to control only certain apps. */
+"PopClip only works in the apps you've chosen" = "O PopClip só funciona nos apps que você escolheu";
 
 /* No comment provided by engineer. */
 "Popup Item" = "Item pop-up";
@@ -839,6 +845,9 @@
 
 /* explanatory text of the alert shown when an extension action fails because macOS automation permission is denied; %@ = the extension's name */
 "To allow the “%@” extension to work, grant access under “PopClip” in Automation settings." = "Para que a extensão “%@” funcione, conceda acesso em “PopClip” nos Ajustes de Automação.";
+
+/* macOS 27.3+. Shown under “PopClip only works in the apps you've chosen”. Use Apple's localized names for System Settings and for the button in its System & App Protection Override pane exactly. */
+"To use it everywhere, remove PopClip in System Settings, then add it again and click “Override System Protections”." = "Para usá-lo em qualquer lugar, remova o PopClip em Ajustes, adicione-o novamente e clique em “Ignorar Proteções do Sistema”.";
 
 /* the free trial has expired */
 "Trial Expired" = "Período de teste expirado";

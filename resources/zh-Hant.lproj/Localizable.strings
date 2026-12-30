@@ -551,6 +551,9 @@
 /* No comment provided by engineer. */
 "No icons found." = "找不到圖示。";
 
+/* macOS 27.3+. Message in the status menu when the user has allowed PopClip to control only certain apps, and the given app is not one of them. %@ is the app name. */
+"No permission to control %@" = "沒有控制「%@」的權限";
+
 /* No comment provided by engineer. */
 "None" = "無";
 
@@ -636,6 +639,9 @@
 
 /* macOS 27.3+. Shown under the title “System & App Protection Override is required”. */
 "PopClip needs this permission to read the text you select in other apps and to perform actions for you." = "PopClip 需要此權限，以便讀取您在其他 App 中選取的文字並為您執行動作。";
+
+/* macOS 27.3+. Title of a note shown when the user has allowed PopClip to control only certain apps. */
+"PopClip only works in the apps you've chosen" = "PopClip 只能在您選擇的 App 中使用";
 
 /* No comment provided by engineer. */
 "Popup Item" = "彈出項目";
@@ -839,6 +845,9 @@
 
 /* explanatory text of the alert shown when an extension action fails because macOS automation permission is denied; %@ = the extension's name */
 "To allow the “%@” extension to work, grant access under “PopClip” in Automation settings." = "若要讓「%@」擴充功能正常運作，請在「自動化」設定的「PopClip」下允許取用。";
+
+/* macOS 27.3+. Shown under “PopClip only works in the apps you've chosen”. Use Apple's localized names for System Settings and for the button in its System & App Protection Override pane exactly. */
+"To use it everywhere, remove PopClip in System Settings, then add it again and click “Override System Protections”." = "若要在所有 App 中使用，請在「系統設定」中移除 PopClip，然後重新加入並按一下「覆蓋系統防護」。";
 
 /* the free trial has expired */
 "Trial Expired" = "試用已過期";

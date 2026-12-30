@@ -551,6 +551,9 @@
 /* No comment provided by engineer. */
 "No icons found." = "Không tìm thấy biểu tượng nào.";
 
+/* macOS 27.3+. Message in the status menu when the user has allowed PopClip to control only certain apps, and the given app is not one of them. %@ is the app name. */
+"No permission to control %@" = "Không có quyền điều khiển %@";
+
 /* No comment provided by engineer. */
 "None" = "Không có";
 
@@ -636,6 +639,9 @@
 
 /* macOS 27.3+. Shown under the title “System & App Protection Override is required”. */
 "PopClip needs this permission to read the text you select in other apps and to perform actions for you." = "PopClip cần quyền này để đọc văn bản bạn chọn trong các ứng dụng khác và thực hiện các hành động cho bạn.";
+
+/* macOS 27.3+. Title of a note shown when the user has allowed PopClip to control only certain apps. */
+"PopClip only works in the apps you've chosen" = "PopClip chỉ hoạt động trong các ứng dụng bạn đã chọn";
 
 /* No comment provided by engineer. */
 "Popup Item" = "Mục bật lên";
@@ -839,6 +845,9 @@
 
 /* explanatory text of the alert shown when an extension action fails because macOS automation permission is denied; %@ = the extension's name */
 "To allow the “%@” extension to work, grant access under “PopClip” in Automation settings." = "Để phần mở rộng “%@” hoạt động, hãy cấp quyền truy cập dưới mục “PopClip” trong cài đặt Tự động hóa.";
+
+/* macOS 27.3+. Shown under “PopClip only works in the apps you've chosen”. Use Apple's localized names for System Settings and for the button in its System & App Protection Override pane exactly. */
+"To use it everywhere, remove PopClip in System Settings, then add it again and click “Override System Protections”." = "Để sử dụng ở mọi nơi, hãy xóa PopClip trong Cài đặt hệ thống, sau đó thêm lại và bấm vào “Ghi đè biện pháp bảo vệ hệ thống”.";
 
 /* the free trial has expired */
 "Trial Expired" = "Đã hết hạn dùng thử";
